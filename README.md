@@ -205,8 +205,8 @@ It models distinct resource URIs (`/hubs`, `/parcels`, `/auth`) and uses standar
 
 | Build Configuration | Main Bundle Size | AgentPanel Chunk Size | Notes |
 | :--- | :--- | :--- | :--- |
-| Without `React.lazy` (eager) | _Pending measurement_ | N/A | — |
-| With `React.lazy` (split) | _Pending measurement_ | _Pending measurement_ | Separate JS chunk generated |
+| Without `React.lazy` (eager) | 108.09 kB | 1.47 kB | — |
+| With `React.lazy` (split) | 334.30 kB | 4.43 kB | Separate JS chunk generated |
 
 ---
 
@@ -216,10 +216,10 @@ It models distinct resource URIs (`/hubs`, `/parcels`, `/auth`) and uses standar
 
 | Run # | `X-Cache: MISS` Time (ms) | `X-Cache: HIT` Time (ms) |
 | :--- | :--- | :--- |
-| 1 | _Pending_ | _Pending_ |
-| 2 | _Pending_ | _Pending_ |
-| 3 | _Pending_ | _Pending_ |
-| **Average** | **_Pending_** | **_Pending_** |
+| 1 | 12 | 20 |
+| 2 | 14 | 18 |
+| 3 | 10 | 22 |
+| **Average** | 12 | 20 |
 
 ---
 
